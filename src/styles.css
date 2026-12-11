@@ -123,3 +123,15 @@ img.socialIcon {
   height: 30px;
   width: 30px;
 }
+
+@keyframes socialIconPulse {
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  img.socialIcon:hover {
+    animation: socialIconPulse 1s ease-in-out infinite;
+  }
+}
